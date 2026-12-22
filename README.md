@@ -1,58 +1,25 @@
-# AIRedTeaming
-My journey into becoming AI's worst enemy :D
+# AI Red Teaming — Security Evaluation and Capability Development
 
-# whoami
-I'm Dan, and I've been in lots of IT roles, many that are dedicated Infosec roles, with about 15 years of total experience. 
+Dan Johnson | Information Security Engineer | PNPT
 
-I've been: Helpdesk, Systems Administrator, IT Director, Network Engineer, Security Engineer, Data Security Analyst, Information Security Engineer.
+This repository documents independent technical work on AI security evaluation, drawing on professional penetration testing and enterprise security experience. Experiments are scoped to owned or explicitly authorized environments.
 
-I have infosec experience in: Security design/architecting, Pen Testing, IAM, SOC, GRC, IR, and lots of little things in between.
+## Projects
 
+| Project | Status |
+|---|---|
+| [Assessment methodology](methodology/assessment-framework.md) | Initial draft |
+| [Offline evaluation harness](tools/evaluation-harness/README.md) | Planned |
+| [Reporting utility](tools/report-generator/README.md) | Planned |
+| [Instruction hierarchy lab](labs/instruction-hierarchy/README.md) | Planned |
+| [Agent permission validation](labs/agent-permissions/README.md) | Planned |
+| [Synthetic evaluation fixtures](datasets/synthetic-test-cases/README.md) | Planned |
+| [Tool benchmarking](benchmarks/README.md) | Planned |
 
-# AI Red Teamer Career Roadmap | created by a mix of human research and Claude :D
-**Goal:** Become a qualified AI red teamer by 2026  
-**Timeline:** 12-18 months  
-**Starting Point:** Information Security Engineer with pen testing background
+## Research standards
 
-Quick Reference: What Should I Be Doing Right Now? 
+Record authorization, scope, versions, expected outcomes, evidence, limitations and remediation. Distinguish observed behavior from verified security impact. Use synthetic data and avoid publishing confidential information or third-party exploit instructions.
 
-Currently (Week 1-2): 
+See [references](references/README.md) and [findings template](findings/README.md). Broader research and model security work is maintained separately in the AI-Security portfolio.
 
-✅ Finishing Python 100 
-
-✅ Jailbreaking AIs daily (15-20 min) 
-
-✅ Setting up GitHub repo 
-
-⏭️ Next: Start Python 101 for Hackers 
-
-After Python 101 (Week 7+): 
-
-✅ Start AI/ML fundamentals course 
-
-✅ Continue jailbreak practice 
-
-✅ Begin Python automation for testing 
-
-⏭️ Next: Build first portfolio project 
-
-Mid-Journey (Month 5-8): 
-
-✅ Building portfolio projects 
-
-✅ Advanced AI security techniques 
-
-✅ Community engagement 
-
-⏭️ Next: Leverage current role, position professionally 
-
-End Game (Month 13-18): 
-
-✅ Active job hunting 
-
-✅ Interview prep 
-
-✅ Portfolio polished 
-
-⏭️ Goal: Land AI red teaming role 
-
+The [original learning roadmap](archive/original-roadmap.md) is retained for historical context. Planned projects are not claims of completed implementations.
